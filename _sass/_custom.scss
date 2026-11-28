@@ -1,0 +1,54 @@
+/*******************************************************************************
+ * Site-specific overrides, loaded last from assets/css/main.scss.
+ * Palette: teal-blue accent, matched to the TJ favicon and the PORTare poster.
+ ******************************************************************************/
+
+$teal: #1b7a8f; // accent on white, 4.97:1
+$teal-light: #5cc1d3; // accent on dark background, 7.1:1
+$navy: #123242; // favicon / PORTare background
+$navy-dark: #132834; // dark-mode page background
+
+:root {
+  --global-theme-color: #{$teal};
+  --global-hover-color: #{$teal};
+  --global-code-bg-color: rgba(27, 122, 143, 0.06);
+  --global-footer-bg-color: #{$navy};
+  --global-footer-text-color: #c9dde4;
+  --global-footer-link-color: #ffffff;
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: #{$navy-dark};
+  --global-code-bg-color: #1a3542;
+  --global-text-color: #e3eef1;
+  --global-text-color-light: #8fb0bc;
+  --global-theme-color: #{$teal-light};
+  --global-hover-color: #{$teal-light};
+  --global-hover-text-color: #{$navy-dark};
+  --global-footer-bg-color: #0e1f28;
+  --global-footer-text-color: #c9dde4;
+  --global-footer-link-color: #ffffff;
+  --global-divider-color: #2a4654;
+  --global-card-bg-color: #183242;
+  --global-newsletter-bg-color: #183242;
+  --global-newsletter-text-color: #e3eef1;
+}
+
+// Profile photo: about 0.75x the theme default on every screen size.
+.profile {
+  width: 75%;
+}
+
+@media (max-width: 575.98px) {
+  .profile.float-right,
+  .profile.float-left {
+    float: none !important;
+    margin: 0 auto 1rem;
+  }
+}
+
+@media (min-width: 576px) {
+  .profile {
+    width: 23%;
+  }
+}
