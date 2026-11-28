@@ -36,6 +36,6 @@ Before moving to computer science, I studied landscape architecture at Tsinghua 
 
 **Research interests**
 
-- Mathematical foundations of machine learning and optimization
-- Geometric and symmetry structure in computation
-- Provable guarantees
+- Theoretical machine learning
+- Geometry of non-convex optimization
+- Randomized numerical linear algebra
