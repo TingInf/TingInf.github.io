@@ -2,14 +2,17 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description:
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 3
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+**Tutor, Introduction to the Theory of Computation**<br>
+Faculty of Computer Science, Otto von Guericke University Magdeburg · 2025–present
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+Weekly exercise sessions for 40+ undergraduate students, taught in German.
 
-{% include courses.liquid %}
+**Tutor, Introduction to Computer Science**<br>
+Faculty of Computer Science, Otto von Guericke University Magdeburg · two consecutive academic years
+
+Java programming assignments and core computer science concepts for 40+ undergraduate students.

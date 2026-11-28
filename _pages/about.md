@@ -2,16 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: BSc Computer Science student at <a href='https://www.ovgu.de/'>Otto von Guericke University Magdeburg</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Magdeburg, Germany</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -22,13 +20,22 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a BSc student in Computer Science at Otto von Guericke University Magdeburg, supported by the
+[Deutschlandstipendium](/news/deutschlandstipendium-2026/). I am currently writing my bachelor's thesis on
+**randomized low-rank matrix approximation and Nyström methods** in the
+[Computational Methods in Systems and Control Theory](https://www.mpi-magdeburg.mpg.de/csc) group at the Max Planck Institute for Dynamics of
+Complex Technical Systems, supervised by Prof. Peter Benner and Dr. Anshul Prajapati.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Previously, I was a research assistant at the Chair of Virtual and Augmented Reality at OVGU, where I worked on web-based 3D Gaussian Splatting.
+This work led to a [full paper at ACM Web3D 2026](https://doi.org/10.1145/3822516.3834874).
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Before moving to computer science, I studied landscape architecture at Tsinghua University (BEng) and Politecnico di Milano (MSc).
+
+**Research interests**
+
+- Mathematical foundations of machine learning and optimization
+- Geometric and symmetry structure in computation
+- Provable guarantees
