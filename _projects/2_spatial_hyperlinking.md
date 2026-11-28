@@ -2,7 +2,7 @@
 layout: page
 title: Spatial Hyperlinking for 3D Gaussian Splatting
 description: An open-source web tool for linking and navigating multi-room 3D Gaussian Splatting captures on mobile and VR.
-img: assets/img/publication_preview/web3d26_thumb.jpg
+img: assets/img/projects/spatial_card.jpg
 importance: 2
 ---
 

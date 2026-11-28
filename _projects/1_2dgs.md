@@ -2,7 +2,7 @@
 layout: page
 title: Differentiable 2D Gaussian Splatting
 description: A differentiable 2D Gaussian splatting renderer in PyTorch, written from scratch.
-img: assets/img/publication_preview/2dgs_thumb.jpg
+img: assets/img/projects/2dgs_card.jpg
 importance: 1
 ---
 
